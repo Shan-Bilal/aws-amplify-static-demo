@@ -1,133 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Welcome to Shan's World</title>
-  <style>
-    :root {
-      --primary-color: #4f46e5;
-      --secondary-color: #6366f1;
-      --background-color: #f9fafb;
-      --text-color: #111827;
-      --light-text: #6b7280;
-      --card-bg: #ffffff;
-      --card-shadow: rgba(0, 0, 0, 0.1);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: var(--background-color);
-      color: var(--text-color);
-      line-height: 1.6;
-    }
-
-    header {
-      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-      color: white;
-      padding: 2rem 1rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.5rem;
-      margin-bottom: 0.5rem;
-    }
-
-    header p {
-      font-size: 1.2rem;
-      color: #e0e7ff;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-    }
-
-    .card {
-      background-color: var(--card-bg);
-      border-radius: 1rem;
-      box-shadow: 0 4px 8px var(--card-shadow);
-      padding: 2rem;
-      margin-bottom: 2rem;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 6px 12px var(--card-shadow);
-    }
-
-    .card h2 {
-      color: var(--primary-color);
-      margin-bottom: 1rem;
-    }
-
-    .card p {
-      color: var(--light-text);
-    }
-
-    .version-note {
-      text-align: center;
-      color: var(--light-text);
-      font-size: 0.95rem;
-      margin: 2rem 0;
-    }
-
-    footer {
-      text-align: center;
-      padding: 1rem;
-      background-color: #e5e7eb;
-      font-size: 0.9rem;
-      color: #374151;
-    }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 2rem;
-      }
-      .card {
-        padding: 1.5rem;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Cloud and DevOps portfolio, packaged as a static site for AWS Amplify Hosting.">
+  <title>Cloud &amp; DevOps Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Welcome to Shan's World</h1>
-    <p>Developer | Designer | Cloud Engineer in Progress</p>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Portfolio / Infrastructure &amp; delivery</p>
+      <h1>Cloud &amp; DevOps</h1>
+      <p class="intro">Hands-on projects in Kubernetes, Terraform, and automated delivery. Each project documents what its checks cover.</p>
+    </div>
   </header>
-
-  <div class="container">
-    <div class="card">
-      <h2>About Me</h2>
-      <p>I'm Shan Bilal, a passionate developer blending design and code. Currently transitioning into the cloud engineering world while keeping my creative roots strong in graphics and UI.</p>
+  <main class="wrap" id="projects">
+    <h2>Selected projects</h2>
+    <div class="cards">
+      <article>
+        <p class="tag">Kubernetes · Helm</p>
+        <h3><a href="https://github.com/Shan-Bilal/k8s-helm-demo">Deploy a Flask app with Helm</a></h3>
+        <p>CI builds the image, deploys it to a temporary kind cluster, and checks both HTTP endpoints.</p>
+      </article>
+      <article>
+        <p class="tag">AWS · Terraform</p>
+        <h3><a href="https://github.com/Shan-Bilal/aws-vpc-ec2-terraform">Define a VPC and Auto Scaling group</a></h3>
+        <p>Terraform modules describe a VPC, load balancer, and EC2 Auto Scaling group. CI validates configuration without provisioning AWS resources.</p>
+      </article>
+      <article>
+        <p class="tag">Azure · Terraform</p>
+        <h3><a href="https://github.com/Shan-Bilal/azure-aks-terraform-platform">Prepare the network for AKS</a></h3>
+        <p>Defines the Azure resource group, virtual network, and subnet for a future cluster. CI validates the network configuration.</p>
+      </article>
     </div>
-
-    <div class="card">
-      <h2>Projects</h2>
-      <p>From dynamic web apps to sleek designs, I've worked on a variety of projects. Stay tuned — more cloud-native projects are coming soon!</p>
-    </div>
-
-    <div class="card">
-      <h2>Get in Touch</h2>
-      <p>You can reach me via <a href="mailto:your.email@example.com">email</a> or connect with me on LinkedIn and GitHub.</p>
-    </div>
-
-    <div class="version-note">
-      <p><strong>Test:</strong> This is version 2</p>
-    </div>
-  </div>
-
-  <footer>
-    &copy; 2025 Shan Bilal. All rights reserved.
-  </footer>
+  </main>
+  <footer class="wrap">Static HTML and CSS · AWS Amplify Hosting build example</footer>
 </body>
 </html>
